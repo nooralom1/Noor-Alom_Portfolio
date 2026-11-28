@@ -78,7 +78,7 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
       { name: "Firebase Suite", icon: SiFirebase, highlight: true },
       { name: "Supabase", icon: SiSupabase },
       { name: "Offline-First / Drift", icon: SiSqlite, highlight: true },
-      { name: "Hive & Isar NoSQL", icon: SiHive },
+      { name: "Hive & GetStorage", icon: SiHive },
       { name: "WebSockets & Realtime", icon: SiSocketdotio },
       { name: "GraphQL", icon: SiGraphql },
     ],
@@ -88,7 +88,7 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
     description: "Third-party SDKs, payment flows, and hardware APIs",
     categoryIcon: FiZap,
     skills: [
-      { name: "Stripe & Payments", icon: SiStripe, highlight: true },
+      { name: "Stripe, SSLCommerz & bKash", icon: SiStripe, highlight: true },
       { name: "In-App Purchases", icon: SiGoogleplay, highlight: true },
       { name: "Google Maps SDK", icon: SiGooglemaps, highlight: true },
       { name: "Push Notifications (FCM)", icon: SiFirebase },

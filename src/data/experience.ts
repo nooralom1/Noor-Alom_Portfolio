@@ -10,10 +10,10 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
     date: "Nov 2025 - Present",
     location: "Badda, Dhaka",
     description:
-      "Own the end-to-end Flutter development lifecycle. Launched the company's first Android app and helped grow the platform from approximately 1K to 6K+ users while maintaining a scalable, production-ready codebase.",
+      "Launched the company's first Android application (Amanah Merchant App), expanding the business from web to mobile. Owned the end-to-end Flutter development lifecycle from architecture and feature development to Play Store release with a scalable, production-ready codebase.",
   },
   {
-    title: "Junior Flutter Developer",
+    title: "Flutter Developer (Junior)",
     organisation: {
       name: "Softvence Agency",
       href: "https://softvence.agency/",
@@ -21,17 +21,17 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
     date: "Oct 2024 - Nov 2025",
     location: "Mohakhali, Dhaka",
     description:
-      "Delivered multiple Flutter apps for international clients with zero project cancellations. Managed Android and iOS releases and worked directly with clients from requirements through successful delivery.",
+      "Delivered multiple Flutter applications for international clients through Fiverr with zero project cancellations. Managed Android and iOS releases on Play Store and App Store while communicating directly with clients to align development with expectations.",
   },
   {
-    title: "Flutter Developer Intern",
+    title: "Flutter Developer (Intern)",
     organisation: {
-      name: "Classic IT & Sky Mart Ltd",
+      name: "Classic It & Sky Mart Ltd",
       href: "https://bd.linkedin.com/company/classicit",
     },
     date: "Jan 2024 - Sep 2024",
     location: "Uttara, Dhaka",
     description:
-      "Built responsive Flutter interfaces, supported REST API integrations, and collaborated through Git-based workflows and code reviews on live production applications.",
+      "Built responsive Flutter interfaces and supported REST API integration for production applications. Assisted with frontend feature development and collaborated through Git-based workflows and code reviews.",
   },
 ];

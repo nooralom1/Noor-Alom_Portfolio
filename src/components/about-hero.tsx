@@ -90,9 +90,9 @@ export default function AboutHero() {
             transition={{ duration: 0.7, delay: 0.25 }}
           >
             <p className="text-xl font-semibold leading-8 text-foreground sm:text-2xl sm:leading-10">
-              I&apos;m a results-driven Flutter Developer with around two years
-              of hands-on experience creating scalable, high-performance apps
-              for Android and iOS.
+              I&apos;m a results-driven Flutter Developer with 3+ years of
+              hands-on experience building and maintaining scalable,
+              high-performance applications for Android and iOS.
             </p>
             <p className="mt-6 max-w-3xl text-base font-medium leading-7 text-muted-foreground">
               My work spans the complete product lifecycle—from translating

@@ -21,6 +21,15 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
   },
   {
     index: 2,
+    title: "Amanah Merchant App",
+    href: "/projects/amanah-merchant",
+    image: "/images/amanah.jpeg",
+    tags: ["Flutter", "B2B E-Commerce", "bKash", "Google Play"],
+    description:
+      "A Flutter-based merchant management and dropshipping platform with product browsing, digital wallet, order tracking, and bKash payment workflows.",
+  },
+  {
+    index: 3,
     title: "Urban Koala",
     href: "/projects/urban-koala",
     image: "/images/urban.jpeg",
@@ -29,7 +38,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
       "Australian on-demand marketplace app for secure local parking, bike storage, instant booking reservations, and in-app payments.",
   },
   {
-    index: 3,
+    index: 4,
     title: "Sleep Cast",
     href: "/projects/sleep-cast",
     image: "/images/sleepcast.jpeg",
@@ -43,7 +52,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
       "Ambient relaxation and soundscape streaming app designed for restful sleep, offline caching, and customizable meditation timers.",
   },
   {
-    index: 4,
+    index: 5,
     title: "Wood Machinery",
     href: "/projects/wood-machinery",
     image: "/images/wood.jpeg",
@@ -259,6 +268,93 @@ export const PROJECTS_CARD: Project[] = [
       {
         label: "Google Play",
         href: "https://play.google.com/store/apps/details?id=kc.app.socor",
+      },
+    ],
+  },
+  {
+    name: "Amanah Merchant App",
+    slug: "amanah-merchant",
+    category: "B2B E-Commerce & Dropshipping App",
+    tagline:
+      "Wholesale ordering, sub-store customization, merchant wallet, and bKash payment workflows for entrepreneurs.",
+    rating: "4.8 ★",
+    downloads: "1K+ Merchants",
+    appCategory: "Business · E-Commerce & Dropshipping",
+    image: "/images/amanah.jpeg",
+    description:
+      "A production Flutter-based e-commerce and merchant management application supporting wholesale and dropshipping business operations. Includes product browsing, inventory management, store customization, order tracking, merchant wallet, and bKash payment workflows.",
+    fullOverview:
+      "Amanah Merchant App is a comprehensive mobile commerce ecosystem launched by Ibrahim Tech BD for Online Hut BD. It transitions a previously web-only merchant platform into a high-performance cross-platform mobile experience. The app allows wholesale merchants, dropshippers, and retail partners to browse verified wholesale inventory, customize their sub-stores, manage customer orders, track commissions, and process instant digital payouts via bKash.",
+    problemSolution: {
+      problem:
+        "Entrepreneurs and online dropshippers in Bangladesh struggle with manual order collation across social platforms, lack of real-time wholesale inventory visibility, and cumbersome payment reconciliations.",
+      solution:
+        "Architected an end-to-end Flutter application with live inventory synchronization, one-tap store customization, digital referral tracking, secure bKash payment gateway integration, and real-time order lifecycle updates.",
+    },
+    metrics: [
+      { label: "Active Merchants", value: "1,000+" },
+      { label: "Store Release", value: "Google Play" },
+      { label: "Orders Streamlined", value: "15K+" },
+      { label: "Crash-Free Rate", value: "99.9%" },
+    ],
+    technologies: [
+      "Flutter",
+      "Dart",
+      "REST APIs",
+      "bKash Payment Gateway",
+      "Clean Architecture",
+      "GetX",
+      "Firebase FCM",
+      "Merchant Wallet",
+    ],
+    features: [
+      {
+        title: "Wholesale Product Browsing & Inventory",
+        description:
+          "Real-time catalog browsing with wholesale pricing, category filters, stock availability alerts, and detailed product specifications.",
+      },
+      {
+        title: "Merchant Digital Wallet & Statements",
+        description:
+          "In-app wallet for tracking sales earnings, referral commissions, pending payouts, and detailed downloadable transaction statements.",
+      },
+      {
+        title: "Integrated bKash Payment Gateway",
+        description:
+          "Automated bKash payment workflows for seamless merchant wallet top-ups, customer order checkouts, and instant payout withdrawals.",
+      },
+      {
+        title: "Store Customization & Sub-Store Branding",
+        description:
+          "Allows merchants to personalize their digital storefront, configure custom pricing margins, and generate branded shareable product links.",
+      },
+      {
+        title: "End-to-End Order Tracking",
+        description:
+          "Real-time order lifecycle tracking from warehouse dispatch to courier delivery with automated push notification alerts.",
+      },
+      {
+        title: "Referral & Affiliate Commission Engine",
+        description:
+          "Built-in referral network tracking and automatic commission calculations incentivizing merchant community growth.",
+      },
+    ],
+    technicalHighlights: [
+      "Built using Clean Architecture strictly separating Data, Domain, and Presentation layers for long-term scalability.",
+      "Integrated official bKash mobile payment APIs with secure signature verification and automated callback webhooks.",
+      "Engineered responsive, pixel-perfect UI tailored for high-density Android devices with custom smooth animations.",
+      "Implemented client-side caching for catalog browsing to ensure snappy performance even over unstable 3G/4G connections.",
+    ],
+    contributions: [
+      "Architected and engineered the company's first Android mobile application, expanding operations from web-only to mobile.",
+      "Implemented product browsing, inventory management, store customization, order tracking, and merchant wallet functionality.",
+      "Integrated REST APIs, bKash payment workflows, referral systems, and financial statements to streamline merchant operations.",
+      "Conducted real-user testing, resolved reported issues, optimized application performance, and successfully launched the app on Google Play Store.",
+    ],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.amanahmerchantstore.app",
       },
     ],
   },
